@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <title>Online Portfolio | Premium</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { box-sizing: border-box; }
+        body {
+            margin: 0;
+            font-family: 'Cairo', sans-serif;
+            background: #0f2027;
+            background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+            color: #fff;
+        }
+        header {
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 40px 20px;
+        }
+        .hero {
+            max-width: 900px;
+            animation: fadeIn 2s ease;
+        }
+        .hero img {
+            width: 170px;
+            height: 170px;
+            border-radius: 50%;
+            border: 5px solid #00d4ff;
+            object-fit: cover;
+            margin-bottom: 20px;
+        }
+        h1 {
+            font-size: 42px;
+            margin: 10px 0;
+        }
+        h1 span {
+            color: #00d4ff;
+        }
+        .subtitle {
+            font-size: 20px;
+            opacity: 0.9;
+        }
+        section {
+            max-width: 1000px;
+            margin: 40px auto;
+            background: rgba(255,255,255,0.08);
+            backdrop-filter: blur(10px);
+            padding: 30px;
+            border-radius: 16px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+            animation: slideUp 1.2s ease;
+        }
+        h2 {
+            border-left: 5px solid #00d4ff;
+            padding-left: 15px;
+            margin-bottom: 20px;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: rgba(0,0,0,0.3);
+            padding: 20px;
+            border-radius: 12px;
+            transition: transform 0.3s, box-shadow 0.3s;
+        }
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+        }
+        footer {
+            text-align: center;
+            padding: 25px;
+            background: rgba(0,0,0,0.4);
+            margin-top: 60px;
+        }
+        @keyframes fadeIn {
+            from { opacity: 0; transform: scale(0.95); }
+            to { opacity: 1; transform: scale(1); }
+        }
+        @keyframes slideUp {
+            from { opacity: 0; transform: translateY(40px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="hero">
+        <img src="hee.jpg" alt="Profile">
+        <h1>Im <span>Hussein</span></h1>
+        <p class="subtitle">طالب جامعي | مهتم بتقنيات البرمجة والتصميم</p>
+    </div>
+</header>
+
+<section>
+    <h2>نبذة عني</h2>
+    <p>
+       I am Hussein, from Iraq, born in 2004, and I graduated 
+from secondary school. Since my childhood, I have been 
+fascinated by technology, which led me to pursue a 
+career in Artificial Intelligence to develop myself and 
+enter the world of technology.
+ I am currently a second-year student in the Artificial 
+Intelligence Department at the University of Mosul. I 
+aim to learn programming and web development using 
+languages such as C++, Python, HTML, CSS, and 
+JavaScript. I enjoy challenges and problem- solving, and 
+my goal is to become a professional programmer in this 
+field.
+ In addition to my studies, I am taking language and 
+programming courses to expand my skills. I also work 
+on personal projects in AI and web development to 
+enhance my practical experience. I believe that 
+continuous learning and hands-on practice are the keys 
+to achieving professionalism in this field.
+    </p>
+</section>
+
+<section>
+    <h2>المعلومات الأكاديمية</h2>
+    <div class="grid">
+        <div class="card">University of Mosul</div>
+        <div class="card">Department of Artificial Intelligence</div>
+        <div class="card">Second Stage</div>
+    </div>
+</section>
+
+<section>
+    <h2>المهارات</h2>
+    <div class="grid">
+        <div class="card">HTML & CSS</div>
+        <div class="card">Python</div>
+        <div class="card">Problem Solving</div>
+        <div class="card">Team Work</div>
+    </div>
+</section>
+
+<section>
+    <h2>المشاريع</h2>
+    <div class="grid">
+        <div class="card">Online Portfolio Website</div>
+        <div class="card">University Programming Projects</div>
+    </div>
+</section>
+
+<section>
+    <h2>التواصل</h2>
+    <div class="grid">
+        <div class="card">📧 zyzh91211@gmail.com</div>
+        <div class="card">💻 GitHub: github.com/yourusername</div>
+    </div>
+</section>
+<footer>
+    <p>© 2025 | Premium Online Portfolio</p>
+</footer>
+
+</body>
+</html>
